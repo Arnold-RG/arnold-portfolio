@@ -121,7 +121,7 @@ function hasPhone(text, { pdf = false } = {}) {
 }
 
 // Published-output email scan: the only allowed personal address is
-// the public resume address. Consumer-mail domains otherwise fail.
+// the public contact address. Consumer-mail domains otherwise fail.
 // Organisation addresses and obvious placeholders / library strings
 // are left alone.
 const allowedPersonalEmail = ["rurangwaarnold", "32", "@gmail.com"].join("");

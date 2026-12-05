@@ -411,7 +411,6 @@ html[data-theme="dark"] .icon-sun {
   background: transparent;
 }
 
-.btn-resume,
 .nav-links {
   display: none;
 }
@@ -455,17 +454,7 @@ html[data-theme="dark"] .icon-sun {
   color: var(--accent);
 }
 
-.drawer-resume {
-  margin-top: 1.75rem;
-  width: 100%;
-}
-
 @media (min-width: 1000px) {
-  .nav-links,
-  .btn-resume {
-    display: inline-flex;
-  }
-
   .nav-links {
     display: flex;
   }

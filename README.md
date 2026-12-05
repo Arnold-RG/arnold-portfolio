@@ -4,7 +4,7 @@
 
 ## Overview
 
-Personal computer-engineering portfolio and résumé website presenting projects and professional experience. Built as a static website rather than a backend application.
+Personal computer-engineering portfolio website presenting projects and professional experience. Built as a static website rather than a backend application.
 
 > **Engineering status:** Repository structure reviewed in November 2026. Specific capabilities and platform/device security are not certified by this README. Confirm a behavior with source and tests before making public claims.
 
@@ -35,13 +35,12 @@ python -m http.server 8000
 
 - Portfolio sections and project links should be accurate and up to date.
 - Responsive typography, accessible navigation, clear contact actions and honest skills representation.
-- A live résumé page should be synchronized with the user's approved career details.
 
 The release experience should support clear labels, accessible focus/keyboard navigation (where applicable), useful errors, and truthful customer-facing information. Preview changes before publishing.
 
 ## Security and privacy
 
-- Publish only approved résumé/contact information and photos; avoid credentials or secrets in client-side code.
+- Publish only approved contact information and photos; avoid credentials or secrets in client-side code.
 - Review external scripts and asset licensing, and set appropriate hosting security headers where supported.
 - Validate third-party links, keyboard access, image alternatives and performance before release.
 
@@ -68,4 +67,4 @@ Keep changes small and reviewable. Update this README when commands or features 
 
 The homepage now includes a responsive ArnovaGroup concept collection, with links to the [Kigali business design gallery](https://arnold-rg.github.io/arnold-portfolio/demos/arnova/). The new projects include distinct salon, café and fashion-retail prototypes; they are speculative prospect designs, **not paid client engagements**.
 
-The portfolio's existing engineering work, approved résumé page and contact details remain intact. The creative gallery uses accessible cards and reduced-motion support, and GitHub Pages must complete its workflow before new changes are visible.
+The portfolio's existing engineering work and contact details remain intact. The creative gallery uses accessible cards and reduced-motion support, and GitHub Pages must complete its workflow before new changes are visible.
