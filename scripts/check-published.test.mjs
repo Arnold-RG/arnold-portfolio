@@ -96,7 +96,7 @@ function compressPdf(input) {
 
 function pdfHits(pdfPath) {
   const root = tmpTree({});
-  const dest = join(root, "resume.pdf");
+  const dest = join(root, "sample.pdf");
   copyFileSync(pdfPath, dest);
   return privacyProblems(root, { repoRoot: false });
 }
@@ -179,7 +179,7 @@ test("negative: clean PDF with mailto only is accepted", () => {
   const clean = makePdf({ text: "Email only", uri: "mailto:rurangwaarnold32@gmail.com" });
   const path = writeTempPdf(clean);
   assert.deepEqual(pdfPhoneHits(path), []);
-  assert.equal(pdfNameHits(path).some((l) => l.includes("resume") || l.includes("t.pdf")), false);
+  assert.equal(pdfNameHits(path).some((l) => l.includes("sample.pdf") || l.includes("t.pdf")), false);
 });
 
 test("negative: HTML with Uvira, museovirasto, and the office number is accepted", () => {
